@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Footer banner">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4169E1"/>
+      <stop offset="50%" stop-color="#0B3DA3"/>
+      <stop offset="100%" stop-color="#0B0D12"/>
+    </linearGradient>
+    <clipPath id="footRound">
+      <rect width="1200" height="100" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footRound)">
+    <rect width="1200" height="100" fill="url(#footGrad)"/>
+    <path d="M0,40 C260,0 520,75 820,28 C1000,0 1120,45 1200,26 L1200,0 L0,0 Z" fill="#0B0D12" fill-opacity="0.28"/>
+    <text x="600" y="64" text-anchor="middle" fill="#E6EEFF" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Thanks for visiting — check out my pinned repositories below</text>
+  </g>
+</svg>
