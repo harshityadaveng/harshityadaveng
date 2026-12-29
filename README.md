@@ -1,10 +1,8 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,50:0B3DA3,100:4169E1&height=210&section=header&text=Full-Stack%20Java%20%26%20MERN%20Developer&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Harshit%20Yadav%20%7C%20BTech%20CSE%20Student%20%7C%20India&descSize=18&descAlignY=62&animation=fadeIn" alt="Full-Stack Java & MERN Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,50:0B3DA3,100:4169E1&height=220&section=header&text=Full%20Stack%20Developer&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=Harshit%20Yadav%20%7C%20Java%20%26%20MERN%20%7C%20BTech%20CSE%20Student&descSize=20&descAlignY=65" alt="Full Stack Developer" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=1000&color=4169E1&center=true&vCenter=true&width=720&lines=Building+Windows+Desktop+Apps+(NetTrack+%26+DataShield);Full-Stack+Java+(Spring+Boot)+%26+MERN+Developer;React+%7C+TypeScript+%7C+Node.js+%7C+FastAPI+%7C+SQLite" alt="Animated typing banner" />
-</p>
+<h3 align="center">Building Windows desktop, full-stack web, and backend applications with Java, MERN, Electron, TypeScript &amp; Python.</h3>
 
 <p align="center">
   <a href="https://harshityadaveng.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Portfolio-4169E1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
