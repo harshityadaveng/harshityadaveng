@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,50:0B3DA3,100:4169E1&height=220&section=header&text=Full%20Stack%20Developer&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=Harshit%20Yadav%20%7C%20Java%20%26%20MERN%20%7C%20BTech%20CSE%20Student&descSize=20&descAlignY=65" alt="Full Stack Developer" />
+  <img width="100%" src="./assets/header.svg" alt="Full Stack Developer — Harshit Yadav" />
 </p>
 
 <h3 align="center">Building Windows desktop, full-stack web, and backend applications with Java, MERN, Electron, TypeScript &amp; Python.</h3>
@@ -72,5 +72,5 @@
 - Clean API design, databases (**MongoDB / MySQL / SQLite**), and automated CI/CD workflows
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4169E1,50:0B3DA3,100:0B0D12&height=110&section=footer" alt="Footer wave" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer banner" />
 </p>
